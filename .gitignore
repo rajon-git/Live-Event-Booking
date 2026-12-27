@@ -1,5 +1,8 @@
-.env5
-/env5
-
+__pycache__/
+*.pyc
 .env
-/env
+node_modules/
+dist/
+.pytest_cache/
+env6
+env6/
